@@ -18,6 +18,6 @@ Variables
 	* - name
 	  - `std::string <https://en.cppreference.com/w/cpp/string/basic_string>`_
 	  - The user's name on the platform.
-	* - projectionType
+	* - state
 	  - :doc:`/types/PlatformUserState/index`
 	  - The user's state on the platform.
