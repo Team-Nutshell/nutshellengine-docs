@@ -3,6 +3,24 @@ Scripting API
 
 The Scripting API is a set of functions that can be used in a :doc:`/types/Script/index`.
 
+Module Parameters
+-----------------
+
+Functions related to module parameters.
+
+.. list-table::
+	:width: 100%
+	:widths: 30 70
+	:header-rows: 1
+	:class: code-table
+
+	* - Name
+	  - Description
+	* - :doc:`/types/Script/setParameter/index`
+	  - Sets a :doc:`/module/index` parameter value.
+	* - :doc:`/types/Script/getParameter/index`
+	  - Returns a :doc:`/module/index` parameter.
+
 Command Line
 ------------
 

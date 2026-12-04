@@ -79,6 +79,10 @@ Functions
 	  - Update function executed once per frame.
 	* - :doc:`/types/Script/destroy/index`
 	  - Destruction function executed once, when the :doc:`/types/Script/index` is destroyed.
+	* - :doc:`/types/Script/setParameter/index`
+	  - Sets a :doc:`/module/index` parameter value.
+	* - :doc:`/types/Script/getParameter/index`
+	  - Returns a :doc:`/module/index` parameter.
 	* - :doc:`/types/Script/getCommandLine/index`
 	  - Returns the parsed command line.
 	* - :doc:`/types/Script/createModel/index`
@@ -442,6 +446,9 @@ Functions
 	./init/index.rst
 	./update/index.rst
 	./destroy/index.rst
+
+	./setParameter/index.rst
+	./getParameter/index.rst
 	
 	./getCommandLine/index.rst
 
