@@ -15,6 +15,9 @@ Variables
 	* - collider
 	  - :doc:`/types/ColliderShape/index`
 	  - The collider's properties.
+	* - excludedEntityGroups
+	  - `std::set <https://en.cppreference.com/w/cpp/container/set>`_\<`std::string <https://en.cppreference.com/w/cpp/string/basic_string>`_>
+	  - The entity groups the :doc:`/types/Collidable/index` won't interact with.
 
 Notes
 -----
@@ -73,6 +76,10 @@ JSON for the :doc:`/file_formats/ntsn/index` scene file format:
 			  - Array of Number
 			  - The capsule's tip, in **object-space**. (if ``type`` is "Capsule").
 			  - Any array of 3 numbers.
+			* - excludedEntityGroups
+			  - Array of String
+			  - The entity groups the :doc:`/types/Collidable/index` won't interact with.
+			  - Any array of strings.
 
 If the only information specified in the scene file is the :doc:`/types/Collidable/index`'s type, the shape will be defined with default values, which are:
 
