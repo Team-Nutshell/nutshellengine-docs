@@ -1153,6 +1153,10 @@
 <td><p><a class="reference internal" href="../ColliderShape/index.html"><span class="doc">ColliderShape</span></a></p></td>
 <td><p>The collider’s properties.</p></td>
 </tr>
+<tr class="row-odd"><td><p>excludedEntityGroups</p></td>
+<td><p><a class="reference external" href="https://en.cppreference.com/w/cpp/container/set">std::set</a>&lt;<a class="reference external" href="https://en.cppreference.com/w/cpp/string/basic_string">std::string</a>&gt;</p></td>
+<td><p>The entity groups the <a class="reference internal" href="#"><span class="doc">Collidable</span></a> won’t interact with.</p></td>
+</tr>
 </tbody>
 </table>
 </section>
@@ -1219,6 +1223,11 @@
 <td><p>Array of Number</p></td>
 <td><p>The capsule’s tip, in <strong>object-space</strong>. (if <code class="docutils literal notranslate"><span class="pre">type</span></code> is “Capsule”).</p></td>
 <td><p>Any array of 3 numbers.</p></td>
+</tr>
+<tr class="row-odd"><td><p>excludedEntityGroups</p></td>
+<td><p>Array of String</p></td>
+<td><p>The entity groups the <a class="reference internal" href="#"><span class="doc">Collidable</span></a> won’t interact with.</p></td>
+<td><p>Any array of strings.</p></td>
 </tr>
 </tbody>
 </table>
