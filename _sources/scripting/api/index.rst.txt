@@ -520,6 +520,8 @@ Functions related to maximum number of frames per second.
 	  - Sets the maximum number of frames per second.
 	* - :doc:`/types/Script/getMaxFPS/index`
 	  - Returns the maximum number of frames per second.
+	* - :doc:`/types/Script/getFPS/index`
+	  - Returns the number of frames per second.
 
 Job System
 ----------

@@ -12,13 +12,16 @@ Functions
 
 	* - Name
 	  - Description
-	* - :doc:`/types/FrameLimiterInterface/getMaxFPS/index`
-	  - Returns the maximum number of frames per second.
 	* - :doc:`/types/FrameLimiterInterface/setMaxFPS/index`
 	  - Sets the maximum number of frames per second.
+	* - :doc:`/types/FrameLimiterInterface/getMaxFPS/index`
+	  - Returns the maximum number of frames per second.
+	* - :doc:`/types/FrameLimiterInterface/getFPS/index`
+	  - Returns the number of frames per second.
 
 .. toctree::
 	:hidden:
 
 	./getMaxFPS/index.rst
 	./setMaxFPS/index.rst
+	./getFPS/index.rst

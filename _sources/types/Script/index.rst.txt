@@ -409,6 +409,8 @@ Functions
 	  - Sets the maximum number of frames per second.
 	* - :doc:`/types/Script/getMaxFPS/index`
 	  - Returns the maximum number of frames per second.
+	* - :doc:`/types/Script/getFPS/index`
+	  - Returns the number of frames per second.
 	* - :doc:`/types/Script/executeJob/index`
 	  - Launches a job to be executed by a worker thread.
 	* - :doc:`/types/Script/dispatchJob/index`
@@ -625,6 +627,7 @@ Functions
 
 	./setMaxFPS/index.rst
 	./getMaxFPS/index.rst
+	./getFPS/index.rst
 
 	./executeJob/index
 	./dispatchJob/index
