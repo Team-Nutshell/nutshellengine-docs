@@ -84,6 +84,7 @@ Types
 	./PlatformUserState/index.rst
 	./ProfilerInterface/index.rst
 	./ProfilerResultNode/index.rst
+	./Random/index.rst
 	./RaycastInformation/index.rst
 	./Renderable/index.rst
 	./Rigidbody/index.rst
