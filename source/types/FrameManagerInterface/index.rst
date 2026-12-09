@@ -1,4 +1,4 @@
-FrameLimiterInterface
+FrameManagerInterface
 =====================
 
 Functions
@@ -12,11 +12,11 @@ Functions
 
 	* - Name
 	  - Description
-	* - :doc:`/types/FrameLimiterInterface/setMaxFPS/index`
+	* - :doc:`/types/FrameManagerInterface/setMaxFPS/index`
 	  - Sets the maximum number of frames per second.
-	* - :doc:`/types/FrameLimiterInterface/getMaxFPS/index`
+	* - :doc:`/types/FrameManagerInterface/getMaxFPS/index`
 	  - Returns the maximum number of frames per second.
-	* - :doc:`/types/FrameLimiterInterface/getFPS/index`
+	* - :doc:`/types/FrameManagerInterface/getFPS/index`
 	  - Returns the number of frames per second.
 
 .. toctree::

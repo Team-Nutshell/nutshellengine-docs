@@ -39,7 +39,7 @@ Types
 	./Font/index.rst
 	./FontGlyph/index.rst
 	./FontID/index.rst
-	./FrameLimiterInterface/index.rst
+	./FrameManagerInterface/index.rst
 	./GamepadID/index.rst
 	./GraphicsModuleInterface/index.rst
 	./IDPool/index.rst

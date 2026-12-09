@@ -1,7 +1,7 @@
 getMaxFPS
 =========
 
-:doc:`/types/FrameLimiterInterface/index`::getMaxFPS
+:doc:`/types/FrameManagerInterface/index`::getMaxFPS
 
 Returns the maximum number of frames per second.
 

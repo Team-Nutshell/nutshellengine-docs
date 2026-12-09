@@ -20,7 +20,7 @@ NutshellEngine
 
 	./fragment_shader/index.rst
 
-	./frame_limiter/index.rst
+	./frame_manager/index.rst
 
 	./job_system/index.rst
 

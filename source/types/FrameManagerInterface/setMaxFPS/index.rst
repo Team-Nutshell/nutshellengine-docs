@@ -1,7 +1,7 @@
 setMaxFPS
 =========
 
-:doc:`/types/FrameLimiterInterface/index`::setMaxFPS
+:doc:`/types/FrameManagerInterface/index`::setMaxFPS
 
 Sets the maximum number of frames per second.
 

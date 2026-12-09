@@ -503,10 +503,10 @@ Functions related to the platform.
 	* - :doc:`/types/Script/isPlatformOverlayVisible/index`
 	  - Checks if the platform's overlay is visible.
 
-Frame Limiter
+Frame Manager
 -------------
 
-Functions related to maximum number of frames per second.
+Functions related to the number of frames per second.
 
 .. list-table::
 	:width: 100%

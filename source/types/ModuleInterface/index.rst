@@ -39,6 +39,9 @@ Variables
 	* - profiler
 	  - :doc:`/types/ProfilerInterface/index`\*
 	  - Memory address to the profiler.
+	* - frameManager
+	  - :doc:`/types/FrameManagerInterface/index`\*
+	  - Memory address to the :doc:`/frame_manager/index`.
 
 Functions
 ---------

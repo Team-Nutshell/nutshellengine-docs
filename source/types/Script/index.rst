@@ -46,9 +46,9 @@ Variables
 	* - assetManager
 	  - :doc:`/types/AssetManagerInterface/index`\*
 	  - Memory address to the :doc:`/asset_manager/index`.
-	* - frameLimiter
-	  - :doc:`/types/FrameLimiterInterface/index`\*
-	  - Memory address to the :doc:`/frame_limiter/index`.
+	* - frameManager
+	  - :doc:`/types/FrameManagerInterface/index`\*
+	  - Memory address to the :doc:`/frame_manager/index`.
 	* - jobSystem
 	  - :doc:`/types/JobSystemInterface/index`\*
 	  - Memory address to the :doc:`/job_system/index`.
