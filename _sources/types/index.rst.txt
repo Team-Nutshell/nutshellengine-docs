@@ -79,6 +79,7 @@ Types
 	./Octree/index.rst
 	./ParticleEmitter/index.rst
 	./PhysicsModuleInterface/index.rst
+	./PhysicsRenderState/index.rst
 	./PlatformModuleInterface/index.rst
 	./PlatformUserInfo/index.rst
 	./PlatformUserState/index.rst

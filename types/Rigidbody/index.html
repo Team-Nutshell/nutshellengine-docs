@@ -682,10 +682,16 @@
 <li class="toctree-l4"><a class="reference internal" href="../PhysicsModuleInterface/raycastAll/index.html">raycastAll</a></li>
 <li class="toctree-l4"><a class="reference internal" href="../PhysicsModuleInterface/setConstantForces/index.html">setConstantForces</a></li>
 <li class="toctree-l4"><a class="reference internal" href="../PhysicsModuleInterface/getConstantForces/index.html">getConstantForces</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../PhysicsModuleInterface/getRenderStates/index.html">getRenderStates</a></li>
 <li class="toctree-l4"><a class="reference internal" href="../PhysicsModuleInterface/setPhysicsUpdatesPerSecond/index.html">setPhysicsUpdatesPerSecond</a></li>
 <li class="toctree-l4"><a class="reference internal" href="../PhysicsModuleInterface/getPhysicsUpdatesPerSecond/index.html">getPhysicsUpdatesPerSecond</a></li>
 </ul>
 </li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../PhysicsRenderState/index.html">PhysicsRenderState</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../PhysicsRenderState/index.html#variables">Variables</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../PhysicsRenderState/index.html#notes">Notes</a></li>
 </ul>
 </li>
 <li class="toctree-l2"><a class="reference internal" href="../PlatformModuleInterface/index.html">PlatformModuleInterface</a><ul>
@@ -914,6 +920,7 @@
 <li class="toctree-l4"><a class="reference internal" href="../Script/raycastAll/index.html">raycastAll</a></li>
 <li class="toctree-l4"><a class="reference internal" href="../Script/setConstantForces/index.html">setConstantForces</a></li>
 <li class="toctree-l4"><a class="reference internal" href="../Script/getConstantForces/index.html">getConstantForces</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../Script/getPhysicsRenderStates/index.html">getPhysicsRenderStates</a></li>
 <li class="toctree-l4"><a class="reference internal" href="../Script/setPhysicsUpdatesPerSecond/index.html">setPhysicsUpdatesPerSecond</a></li>
 <li class="toctree-l4"><a class="reference internal" href="../Script/getPhysicsUpdatesPerSecond/index.html">getPhysicsUpdatesPerSecond</a></li>
 <li class="toctree-l4"><a class="reference internal" href="../Script/playAnimation/index.html">playAnimation</a></li>
@@ -1225,6 +1232,10 @@
 <td><p><a class="reference internal" href="../Math/index.html"><span class="doc">Math</span></a>::vec3</p></td>
 <td><p>The angular velocity of an <a class="reference internal" href="../../entity_component_system/entity/index.html"><span class="doc">Entity</span></a>.</p></td>
 </tr>
+<tr class="row-even"><td><p>interpolatesRender</p></td>
+<td><p>bool</p></td>
+<td><p>Specifies if the <a class="reference internal" href="../../entity_component_system/entity/index.html"><span class="doc">Entity</span></a> should be rendered with an interpolated position and rotation.</p></td>
+</tr>
 </tbody>
 </table>
 </section>
@@ -1286,6 +1297,11 @@
 <td><p>Number</p></td>
 <td><p>The coefficient of dynamic friction, generally used for collision responses.</p></td>
 <td><p>Any number.</p></td>
+</tr>
+<tr class="row-odd"><td><p>interpolatesRender</p></td>
+<td><p>Boolean</p></td>
+<td><p>Specifies if the <a class="reference internal" href="../../entity_component_system/entity/index.html"><span class="doc">Entity</span></a> should be rendered with an interpolated position and rotation.</p></td>
+<td><p>Any boolean (<code class="docutils literal notranslate"><span class="pre">true</span></code> or <code class="docutils literal notranslate"><span class="pre">false</span></code>).</p></td>
 </tr>
 </tbody>
 </table>
