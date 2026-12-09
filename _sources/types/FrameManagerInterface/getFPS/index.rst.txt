@@ -1,7 +1,7 @@
 getFPS
 ======
 
-:doc:`/types/FrameLimiterInterface/index`::getFPS
+:doc:`/types/FrameManagerInterface/index`::getFPS
 
 Returns the number of frames per second.
 

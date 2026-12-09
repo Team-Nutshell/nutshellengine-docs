@@ -75,7 +75,7 @@
 <li class="toctree-l3"><a class="reference internal" href="#animation">Animation</a></li>
 <li class="toctree-l3"><a class="reference internal" href="#user-interface">User Interface</a></li>
 <li class="toctree-l3"><a class="reference internal" href="#platform">Platform</a></li>
-<li class="toctree-l3"><a class="reference internal" href="#frame-limiter">Frame Limiter</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#frame-manager">Frame Manager</a></li>
 <li class="toctree-l3"><a class="reference internal" href="#job-system">Job System</a></li>
 <li class="toctree-l3"><a class="reference internal" href="#networking">Networking</a></li>
 <li class="toctree-l3"><a class="reference internal" href="#scripting">Scripting</a></li>
@@ -119,7 +119,7 @@
 <li class="toctree-l2"><a class="reference internal" href="../../fragment_shader/index.html#outputs">Outputs</a></li>
 </ul>
 </li>
-<li class="toctree-l1"><a class="reference internal" href="../../frame_limiter/index.html">Frame Limiter</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../frame_manager/index.html">Frame Manager</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../../job_system/index.html">Job System</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../../networking/index.html">Networking</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../../scene/index.html">Scene</a></li>
@@ -445,11 +445,11 @@
 <li class="toctree-l3"><a class="reference internal" href="../../types/FontID/index.html#notes">Notes</a></li>
 </ul>
 </li>
-<li class="toctree-l2"><a class="reference internal" href="../../types/FrameLimiterInterface/index.html">FrameLimiterInterface</a><ul>
-<li class="toctree-l3"><a class="reference internal" href="../../types/FrameLimiterInterface/index.html#functions">Functions</a><ul>
-<li class="toctree-l4"><a class="reference internal" href="../../types/FrameLimiterInterface/getMaxFPS/index.html">getMaxFPS</a></li>
-<li class="toctree-l4"><a class="reference internal" href="../../types/FrameLimiterInterface/setMaxFPS/index.html">setMaxFPS</a></li>
-<li class="toctree-l4"><a class="reference internal" href="../../types/FrameLimiterInterface/getFPS/index.html">getFPS</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../types/FrameManagerInterface/index.html">FrameManagerInterface</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../types/FrameManagerInterface/index.html#functions">Functions</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../types/FrameManagerInterface/getMaxFPS/index.html">getMaxFPS</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../types/FrameManagerInterface/setMaxFPS/index.html">setMaxFPS</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../types/FrameManagerInterface/getFPS/index.html">getFPS</a></li>
 </ul>
 </li>
 </ul>
@@ -1854,9 +1854,9 @@
 </tbody>
 </table>
 </section>
-<section id="frame-limiter">
-<h2>Frame Limiter<a class="headerlink" href="#frame-limiter" title="Link to this heading"></a></h2>
-<p>Functions related to maximum number of frames per second.</p>
+<section id="frame-manager">
+<h2>Frame Manager<a class="headerlink" href="#frame-manager" title="Link to this heading"></a></h2>
+<p>Functions related to the number of frames per second.</p>
 <table class="code-table docutils align-default" style="width: 100%">
 <colgroup>
 <col style="width: 30.0%" />
