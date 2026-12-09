@@ -39,5 +39,6 @@ Functions
 	./raycastAll/index.rst
 	./setConstantForces/index.rst
 	./getConstantForces/index.rst
+	./getRenderStates/index.rst
 	./setPhysicsUpdatesPerSecond/index.rst
 	./getPhysicsUpdatesPerSecond/index.rst

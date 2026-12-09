@@ -321,6 +321,8 @@ Functions
 	  - Sets the constant forces.
 	* - :doc:`/types/Script/getConstantForces/index`
 	  - Returns the constant forces.
+	* - :doc:`/types/Script/getPhysicsRenderStates/index`
+	  - Returns the entities render states.
 	* - :doc:`/types/Script/getPhysicsUpdatesPerSecond/index`
 	  - Returns the number of physics updates per second.
 	* - :doc:`/types/Script/setPhysicsUpdatesPerSecond/index`
@@ -604,6 +606,7 @@ Functions
 	./raycastAll/index.rst
 	./setConstantForces/index.rst
 	./getConstantForces/index.rst
+	./getPhysicsRenderStates/index.rst
 	./setPhysicsUpdatesPerSecond/index.rst
 	./getPhysicsUpdatesPerSecond/index.rst
 

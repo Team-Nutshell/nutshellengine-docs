@@ -54,6 +54,9 @@ Variables
 	* - angularVelocity
 	  - :doc:`/types/Math/index`::vec3
 	  - The angular velocity of an :doc:`/entity_component_system/entity/index`.
+	* - interpolatesRender
+	  - bool
+	  - Specifies if the :doc:`/entity_component_system/entity/index` should be rendered with an interpolated position and rotation.
 
 Notes
 -----
@@ -109,3 +112,7 @@ JSON for the :doc:`/file_formats/ntsn/index` scene file format:
 			  - Number
 			  - The coefficient of dynamic friction, generally used for collision responses.
 			  - Any number.
+			* - interpolatesRender
+			  - Boolean
+			  - Specifies if the :doc:`/entity_component_system/entity/index` should be rendered with an interpolated position and rotation.
+			  - Any boolean (``true`` or ``false``).

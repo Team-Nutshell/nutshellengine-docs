@@ -368,6 +368,8 @@ Functions related to physics.
 	  - Sets the constant forces.
 	* - :doc:`/types/Script/getConstantForces/index`
 	  - Returns the constant forces.
+	* - :doc:`/types/Script/getPhysicsRenderStates/index`
+	  - Returns the entities render states.
 	* - :doc:`/types/Script/getPhysicsUpdatesPerSecond/index`
 	  - Returns the number of physics updates per second.
 	* - :doc:`/types/Script/setPhysicsUpdatesPerSecond/index`
