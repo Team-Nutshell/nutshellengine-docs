@@ -24,6 +24,12 @@ Functions
 	  - Sets the constant forces.
 	* - :doc:`/types/PhysicsModuleInterface/getConstantForces/index`
 	  - Returns the constant forces.
+	* - :doc:`/types/PhysicsModuleInterface/getRenderStates/index`
+	  - Returns the entities render states.
+	* - :doc:`/types/PhysicsModuleInterface/setPhysicsUpdatesPerSecond/index`
+	  - Sets the number of physics updates per second.
+	* - :doc:`/types/PhysicsModuleInterface/getPhysicsRenderStates/index`
+	  - Returns the number of physics updates per second.
 
 .. toctree::
 	:hidden:
@@ -33,3 +39,5 @@ Functions
 	./raycastAll/index.rst
 	./setConstantForces/index.rst
 	./getConstantForces/index.rst
+	./setPhysicsUpdatesPerSecond/index.rst
+	./getPhysicsUpdatesPerSecond/index.rst

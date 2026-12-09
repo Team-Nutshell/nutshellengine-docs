@@ -321,6 +321,10 @@ Functions
 	  - Sets the constant forces.
 	* - :doc:`/types/Script/getConstantForces/index`
 	  - Returns the constant forces.
+	* - :doc:`/types/Script/getPhysicsUpdatesPerSecond/index`
+	  - Returns the number of physics updates per second.
+	* - :doc:`/types/Script/setPhysicsUpdatesPerSecond/index`
+	  - Sets the number of physics updates per second.
 	* - :doc:`/types/Script/playSound/index`
 	  - Plays a global sound and returns a unique identifier to this sound source.
 	* - :doc:`/types/Script/playSoundAtPosition/index`
@@ -600,6 +604,8 @@ Functions
 	./raycastAll/index.rst
 	./setConstantForces/index.rst
 	./getConstantForces/index.rst
+	./setPhysicsUpdatesPerSecond/index.rst
+	./getPhysicsUpdatesPerSecond/index.rst
 
 	./playAnimation/index.rst
 	./resumeAnimation/index.rst
