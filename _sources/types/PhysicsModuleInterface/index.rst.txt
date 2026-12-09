@@ -28,7 +28,7 @@ Functions
 	  - Returns the entities render states.
 	* - :doc:`/types/PhysicsModuleInterface/setPhysicsUpdatesPerSecond/index`
 	  - Sets the number of physics updates per second.
-	* - :doc:`/types/PhysicsModuleInterface/getPhysicsRenderStates/index`
+	* - :doc:`/types/PhysicsModuleInterface/getPhysicsUpdatesPerSecond/index`
 	  - Returns the number of physics updates per second.
 
 .. toctree::
