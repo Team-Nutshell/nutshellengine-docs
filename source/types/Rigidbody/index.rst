@@ -18,7 +18,7 @@ Variables
 	* - isAffectedByConstants
 	  - bool
 	  - Specifies if the :doc:`/entity_component_system/entity/index` is affected by the :doc:`/module/physics_module/index`'s constants (for example: gravity).
-	* - lockRotation
+	* - isRotationLocked
 	  - bool
 	  - Controls whether the :doc:`/entity_component_system/entity/index`'s :doc:`/types/Transform/index`'s rotation is affected by torque and collisions.
 	* - mass
@@ -89,7 +89,7 @@ JSON for the :doc:`/file_formats/ntsn/index` scene file format:
 			  - Boolean
 			  - Specifies if the :doc:`/entity_component_system/entity/index` is affected by the Physics Module's constants (for example: gravity).
 			  - Any boolean (``true`` or ``false``).
-			* - lockRotation
+			* - isRotationLocked
 			  - Boolean
 			  - Controls whether the :doc:`/entity_component_system/entity/index`'s :doc:`/types/Transform/index`'s rotation is affected by torque and collisions.
 			  - Any boolean (``true`` or ``false``).
