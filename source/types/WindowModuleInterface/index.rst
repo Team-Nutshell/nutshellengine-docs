@@ -66,6 +66,10 @@ Functions
 	  - Returns the window's title.
 	* - :doc:`/types/WindowModuleInterface/setWindowIcon/index`
 	  - Sets the window's icon.
+	* - :doc:`/types/WindowModuleInterface/setClipboardString/index`
+	  - Sets the clipboard with a string.
+	* - :doc:`/types/WindowModuleInterface/getClipboardString/index`
+	  - Returns the string contained in the clipboard.
 	* - :doc:`/types/WindowModuleInterface/getKeyState/index`
 	  - Returns the state of a keyboard key.
 	* - :doc:`/types/WindowModuleInterface/getMouseButtonState/index`
@@ -140,6 +144,8 @@ Functions
 	./setWindowTitle/index.rst
 	./getWindowTitle/index.rst
 	./setWindowIcon/index.rst
+	./setClipboardString/index.rst
+	./getClipboardString/index.rst
 	./getKeyState/index.rst
 	./getMouseButtonState/index.rst
 	./setCursorPosition/index.rst
