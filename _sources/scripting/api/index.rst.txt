@@ -316,6 +316,10 @@ Functions related to windows and monitors.
 	  - Returns the window's title.
 	* - :doc:`/types/Script/setWindowIcon/index`
 	  - Sets the window's icon.
+	* - :doc:`/types/Script/setClipboardString/index`
+	  - Sets the clipboard with a string.
+	* - :doc:`/types/Script/getClipboardString/index`
+	  - Returns the string contained in the clipboard.
 	* - :doc:`/types/Script/getMonitorWidth/index`
 	  - Returns the width of the main monitor.
 	* - :doc:`/types/Script/getMonitorHeight/index`
