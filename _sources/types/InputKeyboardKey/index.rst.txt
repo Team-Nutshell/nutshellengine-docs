@@ -34,6 +34,16 @@ Declaration
 		X, // Letter X
 		Y, // Letter Y
 		Z, // Letter Z
+		Num0, // 0
+		Num1, // 1
+		Num2, // 2
+		Num3, // 3
+		Num4, // 4
+		Num5, // 5
+		Num6, // 6
+		Num7, // 7
+		Num8, // 8
+		Num9, // 9
 		Space, // Spacebar
 		Shift, // Shift
 		LeftCtrl, // Left Control
@@ -44,16 +54,16 @@ Declaration
 		Backspace, // Backspace
 		Return, // Return
 		Enter, // Enter
-		Num0, // Numpad 0
-		Num1, // Numpad 1
-		Num2, // Numpad 2
-		Num3, // Numpad 3
-		Num4, // Numpad 4
-		Num5, // Numpad 5
-		Num6, // Numpad 6
-		Num7, // Numpad 7
-		Num8, // Numpad 8
-		Num9, // Numpad 9
+		Numpad0, // Numpad 0
+		Numpad1, // Numpad 1
+		Numpad2, // Numpad 2
+		Numpad3, // Numpad 3
+		Numpad4, // Numpad 4
+		Numpad5, // Numpad 5
+		Numpad6, // Numpad 6
+		Numpad7, // Numpad 7
+		Numpad8, // Numpad 8
+		Numpad9, // Numpad 9
 		NumDot, // Numpad .
 		NumPlus, // Numpad +
 		NumMinus, // Numpad -
